@@ -1,0 +1,32 @@
+[metadata]
+name = "Jarvis"
+author = "César Guilherme"
+
+[colors]
+foreground = "#a8e9ff"
+background = "#04111d"
+cursor_bg = "#22d3ee"
+cursor_border = "#22d3ee"
+cursor_fg = "#04111d"
+selection_bg = "#0e5a82"
+selection_fg = "#e6f9ff"
+
+[colors.ansi]
+black   = "#15161e"
+red     = "#f7768e"
+green   = "#9ece6a"
+yellow  = "#e0af68"
+blue    = "#7aa2f7"
+magenta = "#bb9af7"
+cyan    = "#7dcfff"
+white   = "#a9b1d6"
+
+[colors.brights]
+black   = "#414868"
+red     = "#f7768e"
+green   = "#9ece6a"
+yellow  = "#e0af68"
+blue    = "#7aa2f7"
+magenta = "#bb9af7"
+cyan    = "#7dcfff"
+white   = "#c0caf5"
