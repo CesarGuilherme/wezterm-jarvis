@@ -16,7 +16,7 @@ A JARVIS / Stark Industries inspired dark theme for [WezTerm](https://wezfurlong
 ### Option 1 — Clone + symlink (recommended)
 
 ```sh
-git clone https://github.com/cesarguilherme/wezterm-jarvis ~/.config/wezterm-themes/jarvis
+git clone https://github.com/CesarGuilherme/wezterm-jarvis ~/.config/wezterm-themes/jarvis
 mkdir -p ~/.config/wezterm/colors
 ln -sf ~/.config/wezterm-themes/jarvis/jarvis.toml ~/.config/wezterm/colors/jarvis.toml
 ```
@@ -26,7 +26,7 @@ ln -sf ~/.config/wezterm-themes/jarvis/jarvis.toml ~/.config/wezterm/colors/jarv
 ```sh
 mkdir -p ~/.config/wezterm/colors
 curl -o ~/.config/wezterm/colors/jarvis.toml \
-  https://raw.githubusercontent.com/cesarguilherme/wezterm-jarvis/main/jarvis.toml
+  https://raw.githubusercontent.com/CesarGuilherme/wezterm-jarvis/main/jarvis.toml
 ```
 
 ### Activate in `wezterm.lua`
